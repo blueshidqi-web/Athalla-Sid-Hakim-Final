@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moving Drawings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="header">
+        <div class="logo">
+    <a class="logo-home" href="index.html" aria-label="Return home">
+        <img class="full-logo" src="logobig.png" alt="Moving Drawings">
+        <img class="small-logo" src="logosmall.png" alt="">
+    </a>
+    <p>Welcome to the hub for all things animation!</p>
+</div>
+
+        <div class="search">
+            <form action="index.html" method="get">
+                <input id="article-search" name="search" type="search" aria-label="Search">
+                <button type="submit">Search</button>
+            </form>
+            <ul id="search-suggestions" class="search-suggestions"></ul>
+        </div>
+
+        <div class="category-grid">
+            <button class="category" type="button">2D Animation</button>
+            <button class="category" type="button">3D Animation</button>
+            <button class="category" type="button">Stop Motion</button>
+            <button class="category" type="button">Characters</button>
+            <button class="category" type="button">Artists</button>
+        </div>
+    </header>
+    <div class="header-space" aria-hidden="true"></div>
+
+    <main>
+        <section class="featured">
+            <h2>Featured Articles</h2>
+            <div id="featured-articles" class="article-grid">
+                <a class="article-card" href="article.html?id=spongebob">
+                    <img src="spingebill.jpg" alt="Illustration for the SpongeBob animation article">
+                    <h3>SpongeBob SquarePants</h3>
+                </a>
+                <a class="article-card" href="article.html?id=bob-clampett">
+                    <img src="clampettwuzhere.jpg" alt="Illustration for the Clampetts article">
+                    <h3>Bob Clampett</h3>
+                
+                </a>
+                <a class="article-card" href="article.html?id=azumanga-daioh">
+                    <img src="azumanga-daioh.webp" alt="Illustration for the Azumanga Daioh article">
+                    <h3>Azumanga Daioh</h3>
+      
+                </a>
+                <a class="article-card" href="article.html?id=moomins">
+                    <img src="Tanoshii-moomin-ikka_00.jpg" alt="Illustration for the Moomins article">
+                    <h3>Moomins (90s)</h3>
+                 
+                </a>
+            </div>
+        </section>
+        <section id="search-results" class="search-results" hidden>
+            <h2 id="search-results-heading"></h2>
+            <div id="search-result-groups"></div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
